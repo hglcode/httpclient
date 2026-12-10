@@ -31,15 +31,15 @@
         "prepare": "tsc -p tsconfig.build.json"
     },
     "dependencies": {
-        "tough-cookie": "^6.0.2",
-        "undici": "^8.12.3"
+        "tough-cookie": "^6.1.0",
+        "undici": "^8.14.1"
     },
     "devDependencies": {
-        "@types/node": "^26.6.6",
-        "oxlint": "^1.90.0",
-        "oxlint-tsgolint": "^7.0.2005",
+        "@types/node": "^26.6.11",
+        "oxlint": "^1.97.0",
+        "oxlint-tsgolint": "^7.0.2009",
         "tsx": "^4.23.15",
         "typescript": "^7.0.2",
-        "vitest": "^5.0.5"
+        "vitest": "^5.1.2"
     }
 }
